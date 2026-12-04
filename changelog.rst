@@ -1,3 +1,11 @@
+NightFox's Lib Ver. 1.1.14
+--------------------------
+
+- Update some URLs in the readme.
+- Check for errors when initializing NitroFS in the examples.
+- Handle wrapping in angles in `NF_SpriteRotScale()` correctly.
+- Clarify grit settings to convert the water in the animated BG example.
+
 NightFox's Lib Ver. 1.1.13
 --------------------------
 
